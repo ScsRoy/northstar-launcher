@@ -2,11 +2,14 @@
     "schema_version":  1,
     "launcher_version":  "1.0.1",
     "client_target":  "SA-MP 0.3.DL-R1 + OMP-CEF",
-    "generated_utc":  "2026-12-07T19:50:18.9162072Z",
+    "generated_utc":  "2026-12-08T13:17:24.5708418Z",
     "changelog":  "- Rilis Northstar PC Launcher v1.0.1\n- Pembaruan delta patch plugin client \u0026 verifikasi SHA-256",
     "launcher_url":  "https://github.com/ScsRoy/northstar-launcher/releases/download/v1.0.1/NorthstarLauncher-v1.0.1.exe",
-    "launcher_sha256":  "8a96004f4084fa8b6b0a9b891978ecb5df620c61481c7232e8ed87fb1c614407",
-    "launcher_size":  405629,
+    "launcher_sha256":  "40d1089d8a201c29809687310fffde23d7e39126e0443191444a735b9b2ae875",
+    "launcher_size":  416891,
+    "updater_url":  "https://github.com/ScsRoy/northstar-launcher/releases/download/v1.0.1/NorthstarUpdater.exe",
+    "updater_sha256":  "5537c402ff3bfeea7bcd7745dcf1fbb1ac485ea6ba72a544d3ef90fe01a0e563",
+    "updater_size":  165908,
     "force_update":  false,
     "components":  [
                        {
